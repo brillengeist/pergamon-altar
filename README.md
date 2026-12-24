@@ -4,6 +4,7 @@
 
 A seated, narrated tour in VR. In about a quarter of an hour you spend a whole day at the Great Altar of Pergamon, from first light until night. The narration is in English or German.
 
+- [Open it in the browser, or download it on itch.io](https://brillengeist.itch.io/pergamon-altar)
 - [Downloads on GitHub](https://github.com/brillengeist/pergamon-altar/releases)
 - [The tour, hour by hour](https://brillengeist.github.io/pergamon-altar.html)
 
@@ -17,6 +18,8 @@ This repository holds the downloads, not the source code.
 | Quest 2, 3, 3S and Pro | `android.apk` | not yet |
 | Pico and Vive standalone headsets | `android.apk` | not yet |
 | PC headsets on Windows, with OpenXR | `windows.zip` | not yet |
+| Browser, with mouse or finger | on itch.io | Chrome and Brave on a Mac |
+| Browser, with a headset (WebXR) | on itch.io | not yet on a real headset |
 
 If you try it on one of the others, please [open an issue](https://github.com/brillengeist/pergamon-altar/issues) and say what happened.
 
