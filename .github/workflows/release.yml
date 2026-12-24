@@ -1,0 +1,18 @@
+# Makes an empty release with the text of NOTES.md; the files are uploaded to it afterwards.
+name: release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "v$VERSION" --title "Pergamon Altar $VERSION" --notes-file NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}

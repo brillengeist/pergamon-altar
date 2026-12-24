@@ -1,0 +1,46 @@
+Pergamon Altar, a brillengeist experience
+https://brillengeist.github.io
+
+SOURCES
+
+- 3D scans: SMK – Statens Museum for Kunst, public domain
+- Acropolis layout partly after OpenStreetMap data, © OpenStreetMap contributors (ODbL)
+- Elevation: NOAA National Centers for Environmental Information, ETOPO 2022 Global Relief Model, https://doi.org/10.25921/fd45-gt74 (CC0)
+- EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0, modified
+- Font: Marcellus by Astigmatic, SIL Open Font License 1.1
+- Frieze photographs: H. Winnefeld 1910 (AvP III,2), Universitätsbibliothek Heidelberg
+- Kybele: Antikensammlung Kunsthalle zu Kiel, CC BY 4.0
+- Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+- Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30. Place coordinates: © OpenStreetMap contributors (ODbL); Pleiades (CC BY). Elevation: NOAA National Centers for Environmental Information, ETOPO 2022 Global Relief Model, https://doi.org/10.25921/fd45-gt74 (CC0).
+- Voices: ElevenLabs (computer-generated speech)
+- Zeus group: Antikensammlung Kunsthalle zu Kiel, CC BY 4.0
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (the casts were cut to
+the figures, reduced and lit for the headset)
+ODbL: https://opendatacommons.org/licenses/odbl/
+Marcellus: SIL Open Font License 1.1, https://openfontlicense.org
+
+SOFTWARE
+
+Made with Godot Engine, https://godotengine.org/license
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+Notices for the parts it contains: https://github.com/godotengine/godot/blob/4.7.2-stable/COPYRIGHT.txt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
