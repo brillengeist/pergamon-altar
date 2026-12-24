@@ -1,0 +1,21 @@
+# Uploads the files of a release once more, unchanged.
+name: reupload
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        required: true
+permissions:
+  contents: write
+jobs:
+  reupload:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh release download "v$VERSION" -R "$REPO" -D files
+          sha256sum files/*
+          gh release upload "v$VERSION" files/* -R "$REPO" --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          VERSION: ${{ inputs.version }}
